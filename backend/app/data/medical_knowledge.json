@@ -1,0 +1,32 @@
+{
+  "cardiology": {
+    "guidelines": ["ACCF/AHA Guidelines", "Chest pain protocol"],
+    "red_flags": ["Crushing chest pain", "Radiating pain to left arm"],
+    "common_tests": ["ECG", "Troponin", "Echocardiogram"],
+    "drug_interactions": ["Nitrates and PDE5 inhibitors", "Beta blockers and CCBs"]
+  },
+  "neurology": {
+    "guidelines": ["AAN Guidelines", "Stroke protocol"],
+    "red_flags": ["Sudden weakness", "Loss of speech", "Severe headache"],
+    "common_tests": ["CT Scan", "MRI", "EEG"],
+    "drug_interactions": ["Antiepileptics and OC", "Levodopa and MAOIs"]
+  },
+  "general": {
+    "guidelines": ["USPSTF Guidelines", "Fever protocol"],
+    "red_flags": ["Fever over 104F", "Persistent vomiting", "Stiff neck"],
+    "common_tests": ["CBC", "CMP", "Urinalysis"],
+    "drug_interactions": ["NSAIDs and ACE inhibitors", "Macrolides and statins"]
+  },
+  "pharmacy": {
+    "guidelines": ["FDA Alerts", "Allergy protocol"],
+    "red_flags": ["Anaphylaxis", "Steven-Johnson syndrome", "Angioedema"],
+    "common_tests": ["Allergy panel", "Liver function tests"],
+    "drug_interactions": ["Warfarin and antibiotics", "SSRIs and MAOIs"]
+  },
+  "emergency": {
+    "guidelines": ["ACEP Guidelines", "Trauma protocol"],
+    "red_flags": ["Loss of consciousness", "Uncontrollable bleeding", "Difficulty breathing"],
+    "common_tests": ["FAST exam", "ABG", "Lactate"],
+    "drug_interactions": ["Epinephrine and beta blockers", "Opioids and benzos"]
+  }
+}
